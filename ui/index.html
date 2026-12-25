@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Epic Carry On</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <img class="logo" src="icon.svg" alt="Epic Carry On" width="28" height="28">
+  <nav class="tabs" role="tablist">
+    <i id="tab-pill"></i>
+    <button role="tab" id="tab-send" data-tab="send"></button>
+    <button role="tab" id="tab-receive" data-tab="receive"></button>
+  </nav>
+  <div class="top-right">
+    <button class="units" id="units" role="switch"><i></i><span>Mb/s</span><span>MB/s</span></button>
+    <button class="ghost" id="lang"></button>
+  </div>
+</header>
+<main id="main"></main>
+<footer class="bottom">
+  <div><button class="ghost" id="folder"></button></div>
+  <button id="foot-job" hidden><img alt="" id="foot-art"><span><span class="fj"><span id="foot-what"></span><span id="foot-pct"></span></span><span class="line"><i></i></span></span></button>
+  <div><span id="version"></span></div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"></dialog>
+<script src="icons.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

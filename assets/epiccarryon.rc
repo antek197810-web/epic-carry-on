@@ -1,0 +1,25 @@
+#pragma code_page(65001)
+1 ICON "epiccarryon.ico"
+1 24 "epiccarryon.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Epic Carry On"
+      VALUE "ProductName", "Epic Carry On"
+      VALUE "OriginalFilename", "EpicCarryOn.exe"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "ProductVersion", "1.0.0"
+      VALUE "LegalCopyright", "GPL-3.0-or-later"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
