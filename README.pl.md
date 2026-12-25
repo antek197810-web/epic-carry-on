@@ -6,6 +6,8 @@
 
 ![Wybór gier i nośników](docs/send-pl.png)
 
+**[Pobierz EpicCarryOn.exe](https://github.com/antek197810-web/epic-carry-on/releases)**
+
 <!-- why -->
 ## Dlaczego powstał
 
